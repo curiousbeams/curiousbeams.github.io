@@ -4,6 +4,12 @@
 # this file from https://curiousbeams.github.io/gallery.yml.
 
 gallery:
+  - src: ./images/gallery/20261209_willem-go-nogo-meeting.webp
+    caption: Willem at his Go/No-Go presentation.
+
+  - src: ./images/gallery/20261103_microscopy-days.webp
+    caption: Dutch Microscopy Days 2026, Willem's talk in Maastricht.
+
   - src: ./images/gallery/imc-group-photobooth.webp
     caption: IMC21 2026, MInT at the photobooth.
 

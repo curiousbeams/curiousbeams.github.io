@@ -29,13 +29,13 @@ Press **scan** to raster the probe across the field and fill the four signal pan
 
 ## Research directions
 
-Each of our three research directions has its own page:
-
-- [Electron microscopy method development](./research-em-method-dev.md): developing novel algorithms to extract phase information from diffractive measurements efficiently.
-- [Electron optics instrumentation](./research-electron-optics.md): pushing the limits of probe-forming electron-optical components.
-- [Functional imaging of materials and surfaces](./research-functional-imaging.md): investigating surface reconstructions, antiferromagnetic order, and biological structure in three dimensions.
-
 :::{warning} _Under construction_
 The following pages are left as an exercise for the reader.
 If successful, publish! [@feynman1972statistical]
 :::
+
+Each of our current three research directions has its own page:
+
+- [Electron microscopy method development](./research-em-method-dev.md): developing novel algorithms to extract phase information from diffractive measurements efficiently.
+- [Electron optics instrumentation](./research-electron-optics.md): pushing the limits of probe-forming electron-optical components.
+- [Functional imaging of materials and surfaces](./research-functional-imaging.md): investigating surface reconstructions, antiferromagnetic order, and biological structure in three dimensions.

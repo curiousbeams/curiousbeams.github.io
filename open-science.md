@@ -18,9 +18,9 @@ Below are the main open-source organizations and repositories we are actively in
   ],
   "repos": [
     "electronmicroscopy/quantem",
-    "libertem/libertem-parallax",
-    "py4dstem/py4dstem",
     "abtem/abtem"
+    "electronmicroscopy/live4d",
+    "py4dstem/py4dstem",
   ]
 }
 
