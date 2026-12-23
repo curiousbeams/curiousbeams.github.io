@@ -39,3 +39,16 @@ Below you can find all interactive articles, workshops, and tutorials written by
 :show-authors:
 :layout: cards
 ```
+
+## Theses
+
+Below you can find the theses written by students in the lab, with their notebooks.
+
+```{cn:articles}
+:venue: curious-beams
+:collection: theses
+:show-thumbnails:
+:show-date:
+:show-authors:
+:layout: cards
+```

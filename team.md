@@ -97,7 +97,7 @@ He is currently working on applying the principle of reciprocity to simulate par
 ---
 Selected Works:
 
-- [Implementation of more accurate multislice algorithms for low energy TEM](https://curiousbeams.github.io/bep-thesis-mathijs-ms-algos/)
+- [Implementation of more accurate multislice algorithms for low energy TEM](https://cbl.curve.space/articles/curious-beams-bep-thesis-mathijs-ms-algos)
 :::
 
 :::{person}
@@ -125,6 +125,11 @@ Ruben started his Master End Project (MEP) in the Curious Beams Lab in September
 
 Stijn started his applied physics Bachelor End Project (BEP) in the Curious Beams Lab in September 2026, focusing on characterizing electromagnetic lenses using numerical ray-tracing methods.
 His aim is to develop open-source differentiable software for determining higher-order aberration coefficients and predicting electron paths in both electrostatic and magnetic lenses.
+
+---
+Selected Works:
+
+- [EM Ray Tracer: A Differentiable Framework for Simulation, Aberration Analysis and Optimization of Electron-Optical Systems](https://cbl.curve.space/articles/curious-beams-bep-thesis-stijn-em-ray-tracer)
 :::
 
 :::{person}
