@@ -29,7 +29,7 @@ Below you can find all TU Delft lecture notes contributed to by lab members.
 
 ## Computational Articles
 
-Below you can find all interactive articles, workshops, and tutorials written by lab members.
+Below you can find interactive workshops and tutorials written by lab members.
 
 ```{cn:articles}
 :venue: curious-beams
@@ -42,7 +42,7 @@ Below you can find all interactive articles, workshops, and tutorials written by
 
 ## Theses
 
-Below you can find the theses written by students in the lab, with their notebooks.
+Below you can find the theses written by students in the lab.
 
 ```{cn:articles}
 :venue: curious-beams
