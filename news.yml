@@ -1,4 +1,12 @@
 news:
+  - title: Stijn defends his BEP
+    url: https://cbl.curve.space/articles/curious-beams-bep-thesis-stijn-em-ray-tracer
+    date: "17 Dec 2026"
+    image: ./images/banners/cbl-logo.svg
+    description: |
+      Stijn successfully defended his Bachelor’s thesis on EM Ray Tracer, an open-source differentiable framework for the simulation, aberration analysis and optimization of electron-optical systems.
+    tags:
+      - personnel
   - title: Willem passes his Go/No-Go
     date: "09 Dec 2026"
     image: ./images/gallery/20261209_willem-go-nogo-meeting.webp
