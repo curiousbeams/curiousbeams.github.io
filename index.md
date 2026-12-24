@@ -51,7 +51,7 @@ Our goal is to make high-resolution electron microscopy robust and accessible --
 ```{cn:articles}
 :venue: curious-beams
 :collection: presentations
-:limit: 3
+:limit: 2
 :show-thumbnails:
 :show-date:
 :show-authors:
@@ -66,7 +66,7 @@ Our goal is to make high-resolution electron microscopy robust and accessible --
 ```{cn:articles}
 :venue: curious-beams
 :collection: lectures
-:limit: 3
+:limit: 2
 :show-thumbnails:
 :show-authors:
 ```
@@ -79,8 +79,8 @@ Our goal is to make high-resolution electron microscopy robust and accessible --
 
 ```{cn:articles}
 :venue: curious-beams
-:collection: articles
-:limit: 3
+:collection: theses
+:limit: 2
 :show-thumbnails:
 :show-date:
 :show-authors:
@@ -88,7 +88,7 @@ Our goal is to make high-resolution electron microscopy robust and accessible --
 
 :::{div .text-center}
 
-{button}`See All Computational Articles <./interactive-content.md#computational-articles>`
+{button}`See All Curious Beams Theses <./interactive-content.md#theses>`
 
 :::
 

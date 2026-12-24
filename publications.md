@@ -2,13 +2,14 @@
 title: Publications
 ---
 
-:::{warning} _Last updated: 2026 December 12_
+:::{warning} _Last updated: 2026 December 24_
 For a likely more up-to-date list, see [Georgios's Google scholar page](https://scholar.google.com/citations?user=zWvoz5YAAAAJ&hl=en).
 :::
 
 ## 2026
 
-- [quantEM: Quantitative Electron Microscopy Analysis from Differentiable Physics to Neural Priors](https://arxiv.org/abs/2611.21903)
+- [Streaming Parallax Imaging and Direct Ptychography for Tuning Defocused, Large-Step 4D-STEM Scans](https://doi.org/10.48550/arXiv.2612.22062)
+- [quantEM: Quantitative Electron Microscopy Analysis from Differentiable Physics to Neural Priors](https://doi.org/10.48550/arXiv.2611.21903)
 - [Real-space overlap is not enough: Ambiguity in nanobeam iterative ptychography](https://doi.org/10.48550/arXiv.2608.30359)
 - [Gap-free information transfer in 4D-STEM via fusion of complementary scattering channels](https://doi.org/10.1002/advs.76620)
 - [The ABCs of phase retrieval: Connecting the acronyms of scanning transmission electron microscopy](https://doi.org/10.1557/s43577-026-01100-3)
