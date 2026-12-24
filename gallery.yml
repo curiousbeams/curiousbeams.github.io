@@ -4,6 +4,9 @@
 # this file from https://curiousbeams.github.io/gallery.yml.
 
 gallery:
+  - src: ./images/gallery/20261217_stijn-bep.webp
+    caption: Stijn during his BEP defense.
+
   - src: ./images/gallery/20261209_willem-go-nogo-meeting.webp
     caption: Willem at his Go/No-Go presentation.
 
