@@ -12,7 +12,7 @@ Below you can find all interactive presentations given by lab members.
 :show-thumbnails:
 :show-date:
 :show-authors:
-<!-- :layout: cards -->
+:layout: list
 ```
 
 ## Lectures
@@ -24,7 +24,7 @@ Below you can find all TU Delft lecture notes contributed to by lab members.
 :collection: lectures
 :show-thumbnails:
 :show-authors:
-<!-- :layout: cards -->
+:layout: list
 ```
 
 ## Theses
@@ -37,7 +37,7 @@ Below you can find the theses written by students in the lab.
 :show-thumbnails:
 :show-date:
 :show-authors:
-<!-- :layout: cards -->
+:layout: list
 ```
 
 ## Workshops / Tutorials
@@ -50,5 +50,5 @@ Below you can find interactive workshops and tutorials written by lab members.
 :show-thumbnails:
 :show-date:
 :show-authors:
-<!-- :layout: cards -->
+:layout: list
 ```
